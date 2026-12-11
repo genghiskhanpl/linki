@@ -10,6 +10,12 @@
     "nowosci_max": 3,
     "nowosci": [
       {
+        "tytul": "TEST podmiany (zaraz zniknie)",
+        "link": "https://retronics.eu/?a=cat&id=6&l=pl",
+        "kampania": "test",
+        "data": "2026-12-11"
+      },
+      {
         "tytul": "Bajtek 1987: oprawiony rocznik",
         "link": "https://retronics.eu/?a=item&id=394&l=pl",
         "kampania": "bajtek-1987-rocznik",
