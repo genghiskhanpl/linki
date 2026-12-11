@@ -1,0 +1,56 @@
+{
+  "retronics": {
+    "nazwa": "Retronics.eu",
+    "podpis": "Nowe wydania polskiej prasy komputerowej, książki, pokrywy i gadżety retro",
+    "styl": "retronics",
+    "utm": {
+      "source": "instagram",
+      "medium": "bio"
+    },
+    "nowosci_max": 3,
+    "nowosci": [
+      {
+        "tytul": "Bajtek 1987: oprawiony rocznik",
+        "link": "https://retronics.eu/?a=item&id=394&l=pl",
+        "kampania": "bajtek-1987-rocznik",
+        "data": "2026-12-11"
+      }
+    ],
+    "stale": [
+      {
+        "tytul": "Sklep Retronics",
+        "link": "https://retronics.eu/?l=pl",
+        "kampania": "sklep"
+      },
+      {
+        "tytul": "Secret Service w sklepie",
+        "link": "https://retronics.eu/?a=cat&id=63&l=pl",
+        "kampania": "secret-service"
+      },
+      {
+        "tytul": "Newsletter: zapisz się na zapowiedzi",
+        "link": "https://retronicseu.sender.site/",
+        "kampania": "newsletter"
+      },
+      {
+        "tytul": "Patronite: wesprzyj nowe wydania",
+        "link": "https://patronite.pl/Retronics"
+      },
+      {
+        "tytul": "YouTube: filmy z imprez i rozmowy",
+        "link": "https://www.youtube.com/@retronics2685"
+      }
+    ],
+    "logo": "https://retronics.eu/logo.png",
+    "favicon": "https://retronics.eu/favicon.ico",
+    "stopka": "Oficjalne linki sklepu i wydawnictwa Retronics.eu",
+    "www": "https://retronics.eu/",
+    "logo_kadr": [
+      240,
+      "1820/1080",
+      112.5,
+      6.6,
+      22.5
+    ]
+  }
+}
