@@ -10,6 +10,12 @@
     "nowosci_max": 3,
     "nowosci": [
       {
+        "tytul": "Rocznik Top Secret 1–10 w oprawie",
+        "link": "https://retronics.eu/?a=item&id=118&l=pl",
+        "kampania": "ts-1-10-opinia",
+        "data": "2026-12-12"
+      },
+      {
         "tytul": "Belka Secret Service",
         "link": "https://retronics.eu/?a=cat&id=63&l=pl",
         "kampania": "belka-sobota",
