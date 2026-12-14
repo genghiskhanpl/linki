@@ -10,6 +10,12 @@
     "nowosci_max": 3,
     "nowosci": [
       {
+        "tytul": "Roczniki pod choinkę: zamówcie do czwartku 17.12",
+        "link": "https://retronics.eu/?a=cat&id=1&l=pl",
+        "kampania": "roczniki_swieta",
+        "data": "2026-12-14"
+      },
+      {
         "tytul": "Rocznik Top Secret 1–10 w oprawie",
         "link": "https://retronics.eu/?a=item&id=118&l=pl",
         "kampania": "ts-1-10-opinia",
@@ -20,12 +26,6 @@
         "link": "https://retronics.eu/?a=cat&id=63&l=pl",
         "kampania": "belka-sobota",
         "data": "2026-12-12"
-      },
-      {
-        "tytul": "Bajtek 1987: oprawiony rocznik",
-        "link": "https://retronics.eu/?a=item&id=394&l=pl",
-        "kampania": "bajtek-1987-rocznik",
-        "data": "2026-12-11"
       }
     ],
     "stale": [
