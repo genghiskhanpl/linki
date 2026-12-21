@@ -10,21 +10,15 @@
     "nowosci_max": 3,
     "nowosci": [
       {
-        "tytul": "Zamówcie do czwartku 17.12, paczka zdąży przed Wigilią",
-        "link": "https://retronics.eu/?a=cat&id=1&l=pl",
-        "kampania": "ostatni_dzien",
-        "data": "2026-12-15"
+        "tytul": "Secret Service nr 5: przedsprzedaż",
+        "link": "https://retronics.eu/?a=item&id=501&l=pl",
+        "kampania": "ss5-przedsprzedaz",
+        "data": "2026-12-21"
       },
       {
         "tytul": "Rocznik Top Secret 1–10 w oprawie",
         "link": "https://retronics.eu/?a=item&id=118&l=pl",
         "kampania": "ts-1-10-opinia",
-        "data": "2026-12-12"
-      },
-      {
-        "tytul": "Belka Secret Service",
-        "link": "https://retronics.eu/?a=cat&id=63&l=pl",
-        "kampania": "belka-sobota",
         "data": "2026-12-12"
       }
     ],
