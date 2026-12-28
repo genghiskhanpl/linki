@@ -10,6 +10,12 @@
     "nowosci_max": 3,
     "nowosci": [
       {
+        "tytul": "Pokrywy na stare komputery",
+        "link": "https://retronics.eu/?a=cat&id=3&l=pl",
+        "kampania": "pokrywy_model",
+        "data": "2026-12-28"
+      },
+      {
         "tytul": "Secret Service nr 5: przedsprzedaż",
         "link": "https://retronics.eu/?a=item&id=501&l=pl",
         "kampania": "ss5-przedsprzedaz",
