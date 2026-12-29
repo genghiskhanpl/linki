@@ -10,6 +10,12 @@
     "nowosci_max": 3,
     "nowosci": [
       {
+        "tytul": "Zacznij od dwójki: Secret Service nr 2",
+        "link": "https://retronics.eu/?a=item&id=421&l=pl",
+        "kampania": "zacznij_od_dwojki",
+        "data": "2026-12-29"
+      },
+      {
         "tytul": "Pokrywy na stare komputery",
         "link": "https://retronics.eu/?a=cat&id=3&l=pl",
         "kampania": "pokrywy_model",
@@ -20,12 +26,6 @@
         "link": "https://retronics.eu/?a=item&id=501&l=pl",
         "kampania": "ss5-przedsprzedaz",
         "data": "2026-12-21"
-      },
-      {
-        "tytul": "Rocznik Top Secret 1–10 w oprawie",
-        "link": "https://retronics.eu/?a=item&id=118&l=pl",
-        "kampania": "ts-1-10-opinia",
-        "data": "2026-12-12"
       }
     ],
     "stale": [
